@@ -18,10 +18,13 @@ An AI-powered web application built with **Python**, **Streamlit**, and the **Go
 
 ## 🛠️ Tech Stack
 
-* **Frontend:** [Streamlit](https://streamlit.io)
-* **LLM & SDK:** Google GenAI SDK (`gemini-4-hydrogen` / `gemini-2.5-flash`)
-* **Data Validation:** Pydantic
-* **Environment Management:** `python-dotenv`
+* **Frontend & Backend:** Python, [Streamlit](https://streamlit.io) (Unified full-stack framework)
+* **LLM & AI SDK:** Google GenAI SDK (`gemini-4-hydrogen` / `gemini-2.5-flash`)
+* **Data Validation:** Pydantic (`BaseModel` & `Field`)
+* **Database / Storage:** Stateless (In-memory session processing; no external database)
+* **Deployment & Hosting:** [Streamlit Community Cloud](https://streamlit.io) with GitHub CI/CD
+* **Configuration & Security:** `python-dotenv` (local) & Streamlit Secrets (production)
+
 
 ---
 
